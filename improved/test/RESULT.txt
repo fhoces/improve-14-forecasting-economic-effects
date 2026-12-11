@@ -1,0 +1,15 @@
+Execution test on made-up files (outputs deleted after the checks)
+01 to 03 finish with default switches: passed
+switches (midpoint rule, weighted Total, frame file, drop options) finish: passed
+Flag 2: only the planted cell is dropped: passed
+Flag 2: the planted participant keeps the other year and the other outcome: passed
+population filter: respondents outside the population are absent: passed
+raking reaches the Table 58 margins (within 1e-6): passed
+economist weights sum to one; other groups weigh one: passed
+frame-file targets equal to the printed shares give the same weights: passed
+planted economists' weighted median comes back: passed
+the same answers unweighted give the other planted value (weights matter): passed
+n of the economists' cell equals the in-population economists minus the planted Flag 2 case: passed
+bootstrap interval contains the median in every cell: passed
+weighted quantile rules on a toy list (lower, midpoint): passed
+outputs from made-up inputs carry the made-up marker: passed

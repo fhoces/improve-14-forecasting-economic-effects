@@ -1,0 +1,7 @@
+gate/
+improved/gate/
+improved/inputs/
+improved/out/step*/
+*.pdf
+*.csv
+__pycache__/
